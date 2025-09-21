@@ -1,3 +1,4 @@
+package src;
 public class Question3_FindNearestMinDistance {
 
     public static int findNearestMinDistance(int[] arr) {

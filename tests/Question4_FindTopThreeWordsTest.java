@@ -1,8 +1,11 @@
+package tests;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.util.List;
 
 import org.junit.jupiter.api.Test;
+
+import src.Question4_FindTopThreeWords;
 
 public class Question4_FindTopThreeWordsTest {
     @Test
