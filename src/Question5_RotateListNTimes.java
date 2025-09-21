@@ -1,12 +1,4 @@
-class ListNode {
-    String val;
-    ListNode next;
-
-    ListNode(String val) {
-        this.val = val;
-        this.next = null;
-    }
-}
+package src;
 
 public class Question5_RotateListNTimes {
 

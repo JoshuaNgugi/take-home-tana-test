@@ -1,7 +1,12 @@
+package tests;
 import static org.junit.Assert.assertNull;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.Test;
+
+import src.ListNode;
+
+import src.Question5_RotateListNTimes;
 
 public class Question5_RotateListNTimesTest {
 
