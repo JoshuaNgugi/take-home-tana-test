@@ -32,7 +32,7 @@
 Compile all Java files
 From the project root, run:
 ```
-javac -cp ".;lib\junit-platform-console-standalone-1.13.0-M3.jar" *.java
+javac -cp ".;lib\junit-platform-console-standalone-1.13.0-M3.jar" ./src/*.java
 
 Run the JUnit 5 tests
 After compilation, run:
